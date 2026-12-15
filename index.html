@@ -128,7 +128,7 @@ const students=[...['تميم بدران','أحمد الحلبي','محمود ا
 ...['أنس بدران','محمد عادل نشأت','محمد فادي الشايب','وسام عجلوني','كريم مريش','أسامة شمس الدين'].map(n=>({name:n,g:'saad'}))].map((x,i)=>({...x,id:i+1}));
 const roster=(sub,tk)=>sub.id==='nour'&&tk?students.filter(st=>st.g===tk):students;
 const subT=(sub,st)=>sub.id==='nour'?[st.g]:sub.t;
-const users={mahmoud:{role:'teacher',name:'أ. محمود'},saad:{role:'teacher',name:'أ. سعد الدين محسن'},tamim:{role:'student',name:'تميم بدران',sid:1},admin:{role:'admin',name:'الإدارة'}};
+const users={mahmoud:{role:'teacher',name:'أ. محمود'},saad:{role:'teacher',name:'أ. سعد الدين محسن'},ibrahim:{role:'teacher',name:'أ. إبراهيم أبو راشد'},tamim:{role:'student',name:'تميم بدران',sid:1},admin:{role:'admin',name:'الإدارة'}};
 const att={};// date|subject|sid -> p/a/l
 ['2026-11-15','2026-11-22','2026-11-29'].forEach((d,di)=>subjects.forEach((s,si)=>students.forEach(st=>{const k=st.id+di*3+si;att[d+'|'+s.id+'|'+st.id]=k%9===0?'a':k%7===0?'l':'p'})));
 const L={p:['حاضر','var(--ok)'],l:['متأخر','var(--late)'],a:['غائب','var(--bad)']};
